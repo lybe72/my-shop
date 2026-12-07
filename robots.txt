@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://lybe72.github.io/my-shop/sitemap.xml
